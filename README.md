@@ -1,4 +1,4 @@
-# Library-Inventory
+# Library Inventory
 Helping Students to check availiabilty of books without going to library
 College Library Availability System
 
